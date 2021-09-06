@@ -1,4 +1,4 @@
-- # GITA FOR WOMEN
+# GITA FOR WOMEN
 
 ### **Timeless Original Stories**
 
