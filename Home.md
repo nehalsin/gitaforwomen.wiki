@@ -89,7 +89,3 @@ PICOLISP
 
 FOSS
 https://directory.fsf.org/wiki/User:Nehal-Singhal
-
-##  Support
-
-You can [buy us a coffee](https://www.buymeacoffee.com/gitaforwomen) if this podcast helped or inspired you. 
