@@ -11,7 +11,7 @@ Just earthlings exploring life in Swadharma and helping share what we've seen vi
 
 When asked why another talk over Gita or requirement of a podcast, the simplest reply has been _swantah sukhay (for own happiness)_. 
 
-The very idea of being able to express thankfulness amd gratitude to the existence is sufficient to contribute to humanity by the medium of the Bhagavat Gita. 
+The very idea of being able to express thankfulness and gratitude to the existence is sufficient to contribute to humanity by the medium of the Bhagavat Gita. 
 
 ## Inspiration for stories
 
@@ -35,6 +35,3 @@ https://m.youtube.com/channel/UCMUB1DUNjevOrc8Z7gd7p6g
 
 Instagram 
 https://www.instagram.com/gitaforwomen
-
-Pinterest
-https://pin.it/58xP7Xw
