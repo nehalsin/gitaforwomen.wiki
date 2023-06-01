@@ -5,7 +5,7 @@
 
 ## About us
 
-Just earthlings exploring life in Swadharma and helping share what we've seen via stories, verse discussions, Q/A sessions and audio classes. 
+Just earthlings exploring life in _Swadharma_ and helping share what we've seen via stories, verse discussions, Q/A sessions and audio classes. 
 
 ## Aim
 
